@@ -1,0 +1,6 @@
+{
+  "name": "Zoya AI Assistant",
+  "description": "An immersive, sassy, and flirty voice-to-voice AI assistant named Zoya with real-time audio interaction, powered by Gemini 3.1 Live stream.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
